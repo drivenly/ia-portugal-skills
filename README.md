@@ -2,21 +2,26 @@
 
 Packs de skills para o Claude, escolhidos, testados e explicados pela [IA Portugal](https://iaportugal.pt).
 
-Cada pack está numa pasta dentro de `packs/` e acompanha um post das nossas redes sociais.
+Cada pack está numa pasta dentro de `packs/` e acompanha um post das nossas redes sociais. Em `downloads/` está o zip de cada pack, pronto a instalar.
 
 ## Como instalar um pack
 
 1. Abre o **Claude Code** no teu computador (por exemplo, na app do Claude, aba Code).
-2. Cola a linha de instalação que recebeste na nossa mensagem e pede ao Claude para a correr.
-3. Quando terminar, as skills ficam disponíveis no Claude Code.
+2. Cola a mensagem que recebeste da IA Portugal. Tem este formato:
 
-A linha tem este formato:
+   ```
+   Instala no Claude Code o pack de skills da IA Portugal: descarrega https://raw.githubusercontent.com/drivenly/ia-portugal-skills/main/downloads/<nome-do-pack>.zip e extrai as pastas do zip para ~/.claude/skills (no Windows, C:\Users\<utilizador>\.claude\skills; cria a pasta se não existir). No fim, diz-me que skills ficaram instaladas.
+   ```
+
+3. Aceita os pedidos de permissão do Claude. Quando terminar, abre uma sessão nova e escreve `/skills` para ver as skills instaladas.
+
+Não precisas de instalar nada antes.
+
+### Alternativa para quem tem Git e Node.js
 
 ```
-npx skills add https://github.com/drivenly/ia-portugal-skills/tree/main/packs/<nome-do-pack> -g -a claude-code -y
+npx skills add https://github.com/drivenly/ia-portugal-skills/tree/main/packs/<nome-do-pack> -g -a claude-code -y --copy
 ```
-
-Precisas do Node.js instalado. Se não o tiveres, o Claude Code ajuda-te a instalá-lo.
 
 ## Créditos e licenças
 
